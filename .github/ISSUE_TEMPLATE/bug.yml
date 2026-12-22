@@ -1,0 +1,31 @@
+name: Something is wrong
+description: A bug, a broken link or a wrong instruction
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you expected as well. Leave out personal and patient data.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. Open ...
+        2. Press ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did it happen?
+      placeholder: Windows 11, Chrome 143, or the version of Python or Node
+  - type: textarea
+    id: log
+    attributes:
+      label: Error message
+      render: text
